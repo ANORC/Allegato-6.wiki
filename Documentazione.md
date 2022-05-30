@@ -1,1 +1,0 @@
-Area di condivisione della documentazione raccolta dal Gruppo di Lavoro ANORC sull'allegato 6 delle Linee Guida AgID su formazione, gestione e conservazione relativamente alla realizzazione dei servizi di interoperabilità applicativa
